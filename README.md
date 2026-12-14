@@ -4,9 +4,9 @@
 
 **Back-End Engineer at [AventraLLC](https://github.com/AventraLLC)**
 
-Multi-tenant SaaS platforms · LLM-integrated services · Go, Python, TypeScript
+Multi-tenant SaaS platforms · LLM-integrated services · Infrastructure and delivery
 
-<img src="https://skillicons.dev/icons?i=go,py,ts,c,postgres,redis,kafka,graphql,nestjs,nextjs,docker,linux" alt="Go, Python, TypeScript, C, PostgreSQL, Redis, Kafka, GraphQL, NestJS, Next.js, Docker, Linux" />
+<img src="https://skillicons.dev/icons?i=go,py,ts,c,postgres,redis,kafka,graphql,nestjs,nextjs,docker,terraform,ansible,githubactions,grafana,linux" alt="Go, Python, TypeScript, C, PostgreSQL, Redis, Kafka, GraphQL, NestJS, Next.js, Docker, Terraform, Ansible, GitHub Actions, Grafana, Linux" />
 
 </div>
 
@@ -21,7 +21,8 @@ Most of my work is commercial and lives in private repositories; the selection b
 - **SaaS architecture** — modular monoliths and microservices, multi-tenancy with PostgreSQL row-level security
 - **LLM integration** — retrieval-augmented generation, conversational agents, OpenAI and GigaChat APIs
 - **Service communication** — gRPC, GraphQL gateways, event-driven messaging with Kafka
-- **Data and infrastructure** — PostgreSQL, Redis, Docker, Linux
+- **Data** — PostgreSQL, Redis
+- **DevOps and infrastructure** — infrastructure as code with Terraform and Ansible, containerised deployments with Docker Compose, CI/CD on GitHub Actions, monitoring with Grafana, automated backups
 
 ## Selected work
 
@@ -36,6 +37,7 @@ Most of my work is commercial and lives in private repositories; the selection b
 | **Student reward system**<br><sub>AventraLLC · team</sub> | Motivation and rewards system for a network of programming schools. | Go |
 | **E-commerce storefront**<br><sub>AventraLLC · team</sub> | Online store for a confectionery manufacturer. | TypeScript |
 | **Logistics company website**<br><sub>AventraLLC · team</sub> | Service website with customer request intake for an air-cargo logistics company. | Python |
+| **Infrastructure platform**<br><sub>AventraLLC · team</sub> | Infrastructure as code for the company's projects: provisioning, server configuration, deployment pipelines, monitoring and backups. | Terraform, Ansible, Docker Compose, GitHub Actions, Caddy, Grafana, restic |
 | **somethingLMS**<br><sub>sole engineer · in development</sub> | Multi-tenant LMS SaaS for franchise operations and course sales, with a self-hosted sandbox for executing student code. | Go (modular monolith), PostgreSQL with row-level security, Next.js |
 
 ### Public
