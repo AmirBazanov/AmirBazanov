@@ -18,15 +18,15 @@ Python, Go, LLM APIs (OpenAI, GigaChat), vector search.
 Multi-tenant LMS SaaS covering franchise operations and course sales, with a self-hosted sandbox for running student code.  
 Go (modular monolith), PostgreSQL with row-level security, Next.js / TypeScript.
 
-**[AMGym](https://github.com/AmirBazanov/AMGym)**  
+**AMGym**  
 Telegram bot and Mini App for tracking training, nutrition and personal tasks: free-form text, voice or photo input is parsed by an LLM and confirmed by the user.  
 Python, Telegram Bot API.
 
-**[crm](https://github.com/AmirBazanov/crm)**  
+**crm**  
 CRM back end built as a set of microservices: a GraphQL gateway and auth in NestJS, user and client services in Go.  
 Go, NestJS, gRPC, Kafka, PostgreSQL, Redis, Docker.
 
-**[bedis](https://github.com/AmirBazanov/bedis)**  
+**bedis**  
 Minimal Redis-like in-memory store with its own RESP protocol implementation, written from scratch.  
 Go.
 
