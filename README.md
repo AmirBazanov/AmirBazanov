@@ -2,9 +2,9 @@
 
 # Amir Bazanov
 
-**Back-End Engineer at [AventraLLC](https://github.com/AventraLLC)**
+**Full-Stack Software Engineer at [AventraLLC](https://github.com/AventraLLC)**
 
-Multi-tenant SaaS platforms · LLM-integrated services · Infrastructure and delivery
+SaaS products end to end · AI and LLM systems · Infrastructure and delivery
 
 <img src="https://skillicons.dev/icons?i=go,py,ts,postgres,redis,nextjs,react,fastapi,docker,terraform,ansible,githubactions,prometheus,grafana,linux" alt="Go, Python, TypeScript, PostgreSQL, Redis, Next.js, React, FastAPI, Docker, Terraform, Ansible, GitHub Actions, Prometheus, Grafana, Linux" />
 
@@ -12,13 +12,16 @@ Multi-tenant SaaS platforms · LLM-integrated services · Infrastructure and del
 
 ## Profile
 
-I design and build back-end systems: multi-tenant SaaS platforms and services that put LLMs to work in real business processes. Go is my primary language; I use Python for LLM and messaging integrations, and TypeScript / Next.js when a product needs a front end. I take projects from data model and architecture through to production, including the infrastructure they run on.
+I build software products end to end: architecture and data model, back end, web front end, AI integration, and the infrastructure the product runs on. My work spans multi-tenant SaaS platforms, LLM-driven services and e-commerce, delivered both as a sole developer and within a team.
+
+Go is my primary back-end language, alongside Python for LLM and messaging integrations; on the front end I work with TypeScript, Next.js and React. I also own delivery: infrastructure as code, CI/CD, monitoring and backups.
 
 Most of my work is commercial and lives in private repositories; the selection below is representative rather than complete.
 
 ## Areas of expertise
 
-- **SaaS architecture** — modular monoliths and microservices, multi-tenancy with PostgreSQL row-level security
+- **Architecture and back end** — modular monoliths and microservices, multi-tenancy with PostgreSQL row-level security
+- **Front end** — Next.js and React with TypeScript, headless CMS (Payload), Telegram Mini Apps, Tailwind CSS
 - **LLM integration** — retrieval-augmented generation, conversational agents, MCP servers for AI agents, OpenAI and GigaChat APIs
 - **Service communication** — gRPC, GraphQL gateways, background processing with Celery and BullMQ, event-driven messaging with Kafka
 - **Data** — PostgreSQL (including pgvector), Redis
