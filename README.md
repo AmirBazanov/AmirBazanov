@@ -2,31 +2,43 @@
 
 # Amir Bazanov
 
-**Back-end engineer · Go · TypeScript · Python**
+**Back-End Engineer at [AventraLLC](https://github.com/AventraLLC)**
 
-SaaS platforms and LLM-integrated services at [AventraLLC](https://github.com/AventraLLC)
+Multi-tenant SaaS platforms · LLM-integrated services · Go, Python, TypeScript
 
-<img src="https://skillicons.dev/icons?i=go,ts,py,c,postgres,redis,kafka,graphql,nestjs,nextjs,docker,linux,neovim" alt="Go, TypeScript, Python, C, PostgreSQL, Redis, Kafka, GraphQL, NestJS, Next.js, Docker, Linux, Neovim" />
+<img src="https://skillicons.dev/icons?i=go,py,ts,c,postgres,redis,kafka,graphql,nestjs,nextjs,docker,linux" alt="Go, Python, TypeScript, C, PostgreSQL, Redis, Kafka, GraphQL, NestJS, Next.js, Docker, Linux" />
 
 </div>
 
-## What I do
+## Profile
 
-I build back-end services and AI-driven products. My main language is Go; I use Python for LLM and bot integrations, and TypeScript / Next.js when a product needs a front end. Most of my work is in private repositories, so the projects below are a summary rather than a full list.
+I design and build back-end systems: multi-tenant SaaS platforms and services that put LLMs to work in real business processes. Go is my primary language; I use Python for LLM and messaging integrations, and TypeScript / Next.js when a product needs a front end. I take projects from data model and architecture through to delivery, working both in a team and as a sole engineer.
 
-## Selected projects
+Most of my work is commercial and lives in private repositories; the selection below is representative rather than complete.
 
-| Project | What it is | Stack |
+## Areas of expertise
+
+- **SaaS architecture** — modular monoliths and microservices, multi-tenancy with PostgreSQL row-level security
+- **LLM integration** — retrieval-augmented generation, conversational agents, OpenAI and GigaChat APIs
+- **Service communication** — gRPC, GraphQL gateways, event-driven messaging with Kafka
+- **Data and infrastructure** — PostgreSQL, Redis, Docker, Linux
+
+## Selected work
+
+### Commercial
+
+| Project | Description | Stack |
 | :-- | :-- | :-- |
-| **AI client-interaction platform**<br><sub>AventraLLC · team · private</sub> | Automates client communication with RAG-backed Telegram bots, CRM sync and billing. A companion Go service generates per-lesson feedback and delivers it to messenger chats. | Python, Go, LLM APIs (OpenAI, GigaChat), vector search |
-| **somethingLMS**<br><sub>solo · private · in development</sub> | Multi-tenant LMS SaaS for franchise operations and course sales, with a self-hosted sandbox for running student code. | Go (modular monolith), PostgreSQL with row-level security, Next.js |
-| **AMGym**<br><sub>personal</sub> | Telegram bot and Mini App for tracking training, nutrition and personal tasks. Free-form text, voice or photo input is parsed by an LLM and confirmed by the user. | Python, Telegram Bot API |
-| **crm**<br><sub>personal</sub> | CRM back end as a set of microservices: a GraphQL gateway and auth in NestJS, user and client services in Go. | Go, NestJS, gRPC, Kafka, PostgreSQL, Redis, Docker |
-| **bedis**<br><sub>personal</sub> | Minimal Redis-like in-memory store with its own RESP protocol implementation, written from scratch. | Go |
+| **AI client-interaction platform**<br><sub>AventraLLC · team</sub> | Platform that automates client communication: RAG-backed conversational agents in Telegram, CRM synchronisation and billing. Includes a dedicated Go service that generates per-lesson feedback and delivers it to messenger chats. | Python, Go, LLM APIs (OpenAI, GigaChat), vector search |
+| **somethingLMS**<br><sub>sole engineer · in development</sub> | Multi-tenant LMS SaaS for franchise operations and course sales, with a self-hosted sandbox for executing student code. | Go (modular monolith), PostgreSQL with row-level security, Next.js |
 
-## Beyond the icons
+### Public
 
-`gRPC` · `RAG` · `LLM APIs (OpenAI, GigaChat)` · `Telegram bots` · `Row-level multi-tenancy` · `Claude Code`
+| Project | Description | Stack |
+| :-- | :-- | :-- |
+| **AMGym** | LLM-driven Telegram assistant and Mini App for training and nutrition tracking: natural-language, voice and photo input is parsed by a model and confirmed by the user. | Python, Telegram Bot API |
+| **crm** | CRM back end built as microservices: a GraphQL gateway and authentication in NestJS, user and client services in Go. | Go, NestJS, gRPC, Kafka, PostgreSQL, Redis, Docker |
+| **bedis** | In-memory key-value store with its own implementation of the Redis serialization protocol (RESP). | Go |
 
 ## Contact
 
