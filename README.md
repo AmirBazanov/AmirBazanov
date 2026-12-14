@@ -1,59 +1,45 @@
-<h1 align="center">Hi 👋, I'm Amir</h1>
-<h3 align="center">Back-end Engineer (Systems focus) • Go / TypeScript / Node.js • AI-integrated platforms</h3>
+# Amir Bazanov
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AmirBazanov&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-</p>
+Back-end engineer — Go, TypeScript, Python. I build SaaS platforms and LLM-integrated services.
 
----
+## What I do
 
-### 👨‍💻 About me
+I work at [AventraLLC](https://github.com/AventraLLC), building back-end services and AI-driven products. My main language is Go; I use Python for LLM and bot integrations, and TypeScript / Next.js when a product needs a front end. Most of my work is in private repositories, so the projects below are a summary rather than a full list.
 
-- Back-end engineer focused on **system-oriented development in Go**
-- Currently building **somethingLMS** solo — a multi-tenant SaaS from schema to ship
-- Familiar with **C** and low-level concepts (memory, pointers, data structures)
-- Learning how high-level abstractions map to **OS and hardware behavior**
-- Building back-end systems with a focus on **performance, correctness and simplicity**
-- Comfortable across the stack when a solo project demands it — **TypeScript / Next.js** on the front, Go on the back
-- Also work on **AlgoAgent**, an AI platform for automated client interaction — RAG-backed Telegram bots, LLM integrations (OpenAI, GigaChat), CRM sync
-- Build with AI-assisted tooling day to day — **Claude Code** for pairing, review, and repo automation, not just autocomplete
+<!-- TODO: role/title and start date at AventraLLC -->
 
----
+## Selected projects
 
-### 🛠 Tech Stack
+**AI client-interaction platform** — AventraLLC, team project, private  
+Automates client communication with RAG-backed Telegram bots, CRM sync and billing. Includes a companion Go service that generates per-lesson feedback and delivers it to messenger chats.  
+Python, Go, LLM APIs (OpenAI, GigaChat), vector search.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=go,c,typescript,nextjs,nodejs,python,postgres,redis,docker,linux,git,neovim" />
-  <img height="48" src="https://cdn.simpleicons.org/claude/D97757" alt="Claude" />
-</p>
+**somethingLMS** — solo project, private, in development  
+Multi-tenant LMS SaaS covering franchise operations and course sales, with a self-hosted sandbox for running student code.  
+Go (modular monolith), PostgreSQL with row-level security, Next.js / TypeScript.
 
----
+**[AMGym](https://github.com/AmirBazanov/AMGym)**  
+Telegram bot and Mini App for tracking training, nutrition and personal tasks: free-form text, voice or photo input is parsed by an LLM and confirmed by the user.  
+Python, Telegram Bot API.
 
-### 🔍 What I work on
+**[crm](https://github.com/AmirBazanov/crm)**  
+CRM back end built as a set of microservices: a GraphQL gateway and auth in NestJS, user and client services in Go.  
+Go, NestJS, gRPC, Kafka, PostgreSQL, Redis, Docker.
 
-- End-to-end SaaS platforms: multi-tenant Postgres (RLS), queues, realtime, sandboxed code execution
-- Custom implementations of **network protocols** (RESP, TCP-based services)
-- Simple **storage components** and internal data structures
-- Concurrent systems in **Go** (goroutines, channels, synchronization)
-- Studying low-level topics using **C** as a learning tool
-- Quick prototyping and small services in **Node.js**
+**[bedis](https://github.com/AmirBazanov/bedis)**  
+Minimal Redis-like in-memory store with its own RESP protocol implementation, written from scratch.  
+Go.
 
----
+## Stack
 
-### 📌 Featured Projects
+- **Languages:** Go, TypeScript, Python, C
+- **Back end:** PostgreSQL, Redis, gRPC, Kafka, NestJS / Node.js
+- **Front end:** Next.js
+- **AI:** LLM APIs (OpenAI, GigaChat), RAG, Telegram bots
+- **Tooling:** Docker, Linux, Git, Neovim, Claude Code
 
-- **somethingLMS** — hybrid LMS SaaS (franchise ops + course sales): Go modular monolith, Postgres with row-level multi-tenancy, self-hosted code-execution sandbox, Next.js frontend. Solo build, private repo, in active development.
-- **AlgoAgentPlatform** — AI platform for client interaction automation: RAG-backed Telegram bots (OpenAI GPT-4, GigaChat, Pinecone vector search), CRM sync, billing. Team project, private repo.
-- **AlgoAutoFeedBackService** — Go sidecar that generates and delivers per-lesson feedback into Telegram/MAX partner chats, talking to AlgoAgentPlatform over HMAC-signed HTTP only — no shared DB, no shared sessions. Private repo, actively maintained.
-- **[bedis](https://github.com/AmirBazanov/bedis)** — Redis-like in-memory store, RESP protocol, written from scratch
-- **[crm](https://github.com/AmirBazanov/crm)** — back-end service focused on architecture and correctness
+## Contact
 
----
+- GitHub: [@AmirBazanov](https://github.com/AmirBazanov)
 
-### 🐍 Contribution Snake
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AmirBazanov/AmirBazanov/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AmirBazanov/AmirBazanov/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/AmirBazanov/AmirBazanov/output/github-snake.svg" />
-</picture>
+<!-- TODO: контакты (email / Telegram / LinkedIn) -->
