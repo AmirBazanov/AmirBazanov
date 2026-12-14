@@ -6,39 +6,37 @@
 
 Multi-tenant SaaS platforms · LLM-integrated services · Infrastructure and delivery
 
-<img src="https://skillicons.dev/icons?i=go,py,ts,c,postgres,redis,kafka,graphql,nestjs,nextjs,docker,terraform,ansible,githubactions,grafana,linux" alt="Go, Python, TypeScript, C, PostgreSQL, Redis, Kafka, GraphQL, NestJS, Next.js, Docker, Terraform, Ansible, GitHub Actions, Grafana, Linux" />
+<img src="https://skillicons.dev/icons?i=go,py,ts,postgres,redis,nextjs,react,fastapi,docker,terraform,ansible,githubactions,prometheus,grafana,linux" alt="Go, Python, TypeScript, PostgreSQL, Redis, Next.js, React, FastAPI, Docker, Terraform, Ansible, GitHub Actions, Prometheus, Grafana, Linux" />
 
 </div>
 
 ## Profile
 
-I design and build back-end systems: multi-tenant SaaS platforms and services that put LLMs to work in real business processes. Go is my primary language; I use Python for LLM and messaging integrations, and TypeScript / Next.js when a product needs a front end. I take projects from data model and architecture through to delivery, working both in a team and as a sole engineer.
+I design and build back-end systems: multi-tenant SaaS platforms and services that put LLMs to work in real business processes. Go is my primary language; I use Python for LLM and messaging integrations, and TypeScript / Next.js when a product needs a front end. I take projects from data model and architecture through to production, including the infrastructure they run on.
 
 Most of my work is commercial and lives in private repositories; the selection below is representative rather than complete.
 
 ## Areas of expertise
 
 - **SaaS architecture** — modular monoliths and microservices, multi-tenancy with PostgreSQL row-level security
-- **LLM integration** — retrieval-augmented generation, conversational agents, OpenAI and GigaChat APIs
-- **Service communication** — gRPC, GraphQL gateways, event-driven messaging with Kafka
-- **Data** — PostgreSQL, Redis
-- **DevOps and infrastructure** — infrastructure as code with Terraform and Ansible, containerised deployments with Docker Compose, CI/CD on GitHub Actions, monitoring with Grafana, automated backups
+- **LLM integration** — retrieval-augmented generation, conversational agents, MCP servers for AI agents, OpenAI and GigaChat APIs
+- **Service communication** — gRPC, GraphQL gateways, background processing with Celery and BullMQ, event-driven messaging with Kafka
+- **Data** — PostgreSQL (including pgvector), Redis
+- **DevOps and infrastructure** — infrastructure as code with Terraform and Ansible, containerised deployments with Docker, CI/CD on GitHub Actions, monitoring with Prometheus, Loki and Grafana, automated backups with restore verification
 
 ## Selected work
 
-### Commercial
+### Commercial — AventraLLC
 
 | Project | Description | Stack |
 | :-- | :-- | :-- |
-| **AI client-interaction platform**<br><sub>AventraLLC · team</sub> | Platform that automates client communication: RAG-backed conversational agents in Telegram, CRM synchronisation and billing. Includes a dedicated Go service that generates per-lesson feedback and delivers it to messenger chats. | Python, Go, LLM APIs (OpenAI, GigaChat), vector search |
-| **Aventra AI**<br><sub>AventraLLC · team</sub> | Platform on which businesses launch conversational bots for communicating with their customers. | Go, LLM APIs |
-| **AventraManage**<br><sub>AventraLLC · team</sub> | Project control hub for a small team working through AI agents: agent activity, git events, deployments and health checks in a single event feed. | Go, PostgreSQL (pgvector), web SPA |
-| **Mentorika**<br><sub>AventraLLC · team</sub> | Daily AI maths tutor: a symbolic engine checks a solution line by line and identifies the type of error, and a language model explains it. | Python, SymPy, LLM APIs |
-| **Student reward system**<br><sub>AventraLLC · team</sub> | Motivation and rewards system for a network of programming schools. | Go |
-| **E-commerce storefront**<br><sub>AventraLLC · team</sub> | Online store for a confectionery manufacturer. | TypeScript |
-| **Logistics company website**<br><sub>AventraLLC · team</sub> | Service website with customer request intake for an air-cargo logistics company. | Python |
-| **Infrastructure platform**<br><sub>AventraLLC · team</sub> | Infrastructure as code for the company's projects: provisioning, server configuration, deployment pipelines, monitoring and backups. | Terraform, Ansible, Docker Compose, GitHub Actions, Caddy, Grafana, restic |
-| **somethingLMS**<br><sub>sole engineer · in development</sub> | Multi-tenant LMS SaaS for franchise operations and course sales, with a self-hosted sandbox for executing student code. | Go (modular monolith), PostgreSQL with row-level security, Next.js |
+| **AventraLMS**<br><sub>sole developer · in production</sub> | Hybrid LMS SaaS: a franchise model for schools (offices, sites, groups, lesson balances, royalties) combined with online course sales. Row-level multi-tenancy, observability, documentation site. | Go (modular monolith), PostgreSQL with row-level security, Next.js / TypeScript |
+| **AventraManage** | Project control hub for a team working through AI agents: agent activity, git events, deployments and health checks in a single feed, with an MCP server for agents, task tracking and a knowledge base. | Go, TypeScript (Vite SPA), PostgreSQL with pgvector |
+| **Mentorika** | Daily AI maths tutor for grades 5–9: finds the first incorrect line in a student's solution and explains only that line. Correctness is verified symbolically; the language model only explains. Delivered as a Telegram bot and Mini App. | Python / FastAPI, SymPy, PostgreSQL, React / TypeScript |
+| **AlgoAgent** | Multi-tenant AI platform for client communications: Telegram bots with RAG, CRM integrations, broadcasts, analytics and billing. A companion Go service generates per-lesson feedback and delivers it to messenger chats. | Python / FastAPI, SQLAlchemy, Celery, PostgreSQL, Redis, Next.js, Go; OpenAI, GigaChat, Pinecone |
+| **Infrastructure platform** | Infrastructure as code for the company's projects: provisioning, server configuration, monitoring and alerting, backups with restore verification, and a single deployment standard for all services. | Terraform, Ansible, Docker, Caddy, Prometheus, Alertmanager, Loki, Grafana, restic |
+| **E-commerce platform**<br><sub>client project</sub> | Online store integrated with the client's 1C ERP: catalogue, stock with reservations, checkout with server-side recalculation, courier and pickup-point delivery, multi-warehouse and multilingual content managed from the admin panel. | Next.js 15, Payload CMS 3, PostgreSQL, Redis / BullMQ, Tailwind CSS |
+| **Logistics company website**<br><sub>client project</sub> | Landing site and mini-CRM for a logistics company: content models and customer request intake through an API. | Python / Django 5 |
 
 ### Public
 
