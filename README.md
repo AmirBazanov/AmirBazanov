@@ -6,8 +6,6 @@ Back-end engineer — Go, TypeScript, Python. I build SaaS platforms and LLM-int
 
 I work at [AventraLLC](https://github.com/AventraLLC), building back-end services and AI-driven products. My main language is Go; I use Python for LLM and bot integrations, and TypeScript / Next.js when a product needs a front end. Most of my work is in private repositories, so the projects below are a summary rather than a full list.
 
-<!-- TODO: role/title and start date at AventraLLC -->
-
 ## Selected projects
 
 **AI client-interaction platform** — AventraLLC, team project, private  
@@ -41,5 +39,3 @@ Go.
 ## Contact
 
 - GitHub: [@AmirBazanov](https://github.com/AmirBazanov)
-
-<!-- TODO: контакты (email / Telegram / LinkedIn) -->
